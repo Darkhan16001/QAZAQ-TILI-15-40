@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Қазақстан индустриясы | QAZAQ TILI</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#17172d,#373052);
+    color: white;
+    padding: 40px;
+}
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+.card {
+    background: #292b49;
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid #777099;
+}
+h1 { color: #ffd17d; }
+a { color: #8ddcff; }
+canvas {
+    width: 100%;
+    height: 350px;
+    background: white;
+    border-radius: 12px;
+    touch-action: none;
+}
+button {
+    padding: 12px 20px;
+    margin: 8px;
+    border: 0;
+    border-radius: 9px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+<main>
+<a href="../index.html">← Барлық сабақтар</a>
+
+<div class="card">
+<h1>Қазақстан индустриясы</h1>
+<p>Қазақ тілі • 80 минут • 25 оқушы • 3 команда</p>
+
+<h2>Интерактивті тақта</h2>
+<canvas id="board"></canvas>
+
+<button onclick="clearBoard()">Тақтаны тазалау</button>
+<button onclick="saveBoard()">PNG сақтау</button>
+</div>
+</main>
+
+<script>
+const canvas = document.getElementById("board");
+const ctx = canvas.getContext("2d");
+canvas.width = 1000;
+canvas.height = 350;
+
+let drawing = false;
+
+function point(e) {
+    const r = canvas.getBoundingClientRect();
+    return {
+        x: (e.clientX-r.left)*canvas.width/r.width,
+        y: (e.clientY-r.top)*canvas.height/r.height
+    };
+}
+
+canvas.addEventListener("pointerdown", e => {
+    drawing = true;
+    const p = point(e);
+    ctx.beginPath();
+    ctx.moveTo(p.x,p.y);
+    canvas.setPointerCapture(e.pointerId);
+});
+
+canvas.addEventListener("pointermove", e => {
+    if (!drawing) return;
+    const p = point(e);
+    ctx.strokeStyle = "#111111";
+    ctx.lineWidth = 4;
+    ctx.lineCap = "round";
+    ctx.lineTo(p.x,p.y);
+    ctx.stroke();
+});
+
+canvas.addEventListener("pointerup", () => drawing=false);
+canvas.addEventListener("pointercancel", () => drawing=false);
+
+function clearBoard() {
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+}
+
+function saveBoard() {
+    const a = document.createElement("a");
+    a.download = "taqta.png";
+    a.href = canvas.toDataURL("image/png");
+    a.click();
+}
+</script>
+<!-- DARKHAN TOOLS START -->
+<link rel="stylesheet" href="../lesson-tools.css">
+
+<section class="card" id="lesson-tools">
+  <h2>⏱ 80 минуттық сабақ таймері</h2>
+  <h1 id="timer">80:00</h1>
+  <div class="row">
+    <button id="startTimer">▶ Бастау</button>
+    <button id="pauseTimer">⏸ Тоқтата тұру</button>
+    <button id="resetTimer">↻ Қайта бастау</button>
+  </div>
+</section>
+
+<section class="card">
+  <h2>✏️ Интерактивті тақта</h2>
+  <p>Мұғалім тақтаға жазып, мысалдар көрсете алады.</p>
+
+  <div class="row">
+    <button id="pen">✏️ Қалам</button>
+    <button id="eraser">Өшіргіш</button>
+    <input id="boardColor" type="color" value="#111111">
+    <label>Қалыңдығы
+      <input id="boardSize" type="range" min="1" max="20" value="4">
+    </label>
+    <button id="clearBoard">Тазалау</button>
+    <button id="saveBoard">PNG сақтау</button>
+  </div>
+
+  <canvas id="interactiveBoard" class="board"></canvas>
+</section>
+
+<section class="card">
+  <h2>🏆 Командалық бағалау</h2>
+  <p>25 оқушы • 3 команда • 9 / 8 / 8</p>
+  <div id="teamScores" class="score-grid"></div>
+
+  <div class="row">
+    <button id="showWinner">Жеңімпазды анықтау</button>
+    <button id="resetScores">Ұпайларды тазалау</button>
+  </div>
+
+  <h2 id="winner"></h2>
+</section>
+
+<script src="../lesson-tools.js" defer></script>
+<!-- DARKHAN TOOLS END -->
+</body>
+</html>

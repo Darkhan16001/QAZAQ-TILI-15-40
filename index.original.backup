@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Қазақ тілі | BY DARKHAN</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top left, #285474, transparent 50%), #081321;
+      color: #f5f9ff;
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    header {
+      padding: 32px;
+      margin-bottom: 25px;
+      border: 1px solid #526d88;
+      border-radius: 22px;
+      background: linear-gradient(130deg, #295574, #10223b);
+    }
+
+    header span {
+      color: #f3c779;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 12px 0;
+      font-size: clamp(28px, 5vw, 46px);
+      line-height: 1.3;
+    }
+
+    header p {
+      margin: 0;
+      color: #d7e5f5;
+      font-size: 18px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: 20px;
+    }
+
+    .lesson {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 25px;
+      background: #14263d;
+      border: 1px solid #405c7b;
+      border-radius: 20px;
+      color: #f5f9ff;
+      text-decoration: none;
+    }
+
+    .lesson:hover {
+      background: #1c3451;
+      border-color: #f3c779;
+    }
+
+    .lesson:focus-visible {
+      outline: 3px solid #f3c779;
+      outline-offset: 4px;
+    }
+
+    .lesson span {
+      padding: 6px 14px;
+      border-radius: 25px;
+      background: #2c4967;
+      color: #f3c779;
+      font-weight: 700;
+    }
+
+    .lesson h2 {
+      margin: 18px 0;
+      font-size: 22px;
+      line-height: 1.5;
+    }
+
+    .lesson b {
+      margin-top: auto;
+      padding-top: 12px;
+      color: #75e5bd;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 30px 3px 10px;
+      color: #b8cbe2;
+    }
+
+    footer strong {
+      color: #f3c779;
+    }
+
+    @media (max-width: 500px) {
+      main {
+        padding: 18px 12px;
+      }
+
+      header,
+      .lesson {
+        padding: 22px;
+      }
+    }
+  </style>
+<style>
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+.lesson h2 {
+  font-weight: 800;
+  overflow-wrap: break-word;
+}
+header h1 {
+  font-weight: 900;
+}
+</style>
+<!-- DARKHAN LARGE TITLES START -->
+<style>
+
+/* САБАҚ КАРТОЧКАЛАРЫ */
+a.lesson,
+a.card {
+    padding: 35px !important;
+    min-height: 310px !important;
+    border-radius: 22px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 18px !important;
+}
+
+/* ЖОҒАРҒЫ НӨМІР */
+a.lesson span,
+a.card span {
+    font-size: 21px !important;
+    font-weight: 900 !important;
+    color: #ffd17d !important;
+}
+
+/* ТАҚЫРЫПТАРДЫ ҮЛКЕЙТУ */
+a.lesson h2,
+a.card h2 {
+    font-size: clamp(32px, 2.9vw, 49px) !important;
+    font-weight: 900 !important;
+    line-height: 1.3 !important;
+    letter-spacing: -0.4px !important;
+    color: #ffffff !important;
+    overflow-wrap: break-word !important;
+    margin: 10px 0 20px !important;
+}
+
+/* САБАҚТЫ АШУ */
+a.lesson b,
+a.card b {
+    font-size: 24px !important;
+    font-weight: 900 !important;
+    color: #79e9bd !important;
+    margin-top: auto !important;
+}
+
+/* БАСТЫ ТАҚЫРЫП */
+header h1 {
+    font-size: clamp(60px, 7vw, 110px) !important;
+    font-weight: 900 !important;
+}
+
+/* ЕКІ БАҒАН - ТАҚЫРЫПТАР ҮЛКЕН БОЛУ ҮШІН */
+nav.grid,
+.grid {
+    grid-template-columns: repeat(2, minmax(0,1fr)) !important;
+    gap: 24px !important;
+}
+
+/* ТЕЛЕФОН */
+@media(max-width:700px) {
+    nav.grid,
+    .grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    a.lesson h2,
+    a.card h2 {
+        font-size: 31px !important;
+    }
+
+    a.lesson,
+    a.card {
+        padding: 24px !important;
+        min-height: 260px !important;
+    }
+}
+
+</style>
+<!-- DARKHAN LARGE TITLES END -->
+</head>
+
+<body>
+  <main>
+    <header>
+  <span>1-КУРС · ИНТЕРАКТИВТІ САБАҚТАР</span>
+  <h1>Қазақ тілі</h1>
+  <p>Қазақстан индустриясы, жаһандану, адам және қоғам, сәулет өнері. Сабақты бастау үшін тақырыпты таңда.</p>
+</header>
+
+    <nav class="grid" aria-label="Сабақтар">
+<a class="lesson" href="./sabak01/index.html">
+  <span>1-САБАҚ</span>
+  <h2>Қазақстан индустриясы</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak02/index.html">
+  <span>2-САБАҚ</span>
+  <h2>Қара көмір. Мыс кендері. Сөйлеу шеберлігіне қойылатын талаптар</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak03/index.html">
+  <span>3-САБАҚ</span>
+  <h2>Мұнай индустриясы. Сөз дәлдігі</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak04/index.html">
+  <span>4-САБАҚ</span>
+  <h2>Әлемнің ірі индустриялық алпауыттары Қазақстанда</h2>
+  <b>Сабақты ашу →</b>
+</a>
+
+<a class="lesson" href="./sabak06/index.html">
+  <span>5-САБАҚ</span>
+  <h2>Жаһандық құзыреттер</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak07/index.html">
+  <span>6-САБАҚ</span>
+  <h2>Ұлттық мәдениеттің жаһандану үрдісі. Тілдік норма. Ғылыми стиль</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak08/index.html">
+  <span>7-САБАҚ</span>
+  <h2>Экономикалық жаһандану. Сөзжасамдық тәсілдер</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak09/index.html">
+  <span>8-САБАҚ</span>
+  <h2>Аумақтық жаһандану. Сөзжасамның аналитикалық тәсілі</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak10/index.html">
+  <span>9-САБАҚ</span>
+  <h2>Ақпараттық-коммуникациялық жаһандану. Лексика-семантикалық тәсіл</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak11/index.html">
+  <span>10-САБАҚ</span>
+  <h2>Адамзат дамуының жаһандық мәселелері. Сөзжасамдық нормалар</h2>
+  <b>Сабақты ашу →</b>
+</a>
+
+<a class="lesson" href="./sabak13/index.html">
+  <span>11-САБАҚ</span>
+  <h2>Қоғамның байлығы - адам. Сынақ</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak14/index.html">
+  <span>12-САБАҚ</span>
+  <h2>Адам өмірін қорғау - басты міндет. Сөз тазалығы</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak15/index.html">
+  <span>13-САБАҚ</span>
+  <h2>Адамның денсаулығы - қоғам байлығы. Тіркестердің мағыналық байланысы</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak16/index.html">
+  <span>14-САБАҚ</span>
+  <h2>Қоршаған орта мен спорттың адам өміріне әсері</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak17/index.html">
+  <span>15-САБАҚ</span>
+  <h2>Адам өмірі және қоршаған орта. Сөйлем мүшелерінің орын тәртібі. Көркем әдебиет стилі</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak18/index.html">
+  <span>16-САБАҚ</span>
+  <h2>Спорттың адам өміріне пайдасы. Мәтіндегі сөйлемдердің орын тәртібі</h2>
+  <b>Сабақты ашу →</b>
+</a>
+
+<a class="lesson" href="./sabak20/index.html">
+  <span>17-САБАҚ</span>
+  <h2>Қазақстан сәулет өнерінің дамуы</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak21/index.html">
+  <span>18-САБАҚ</span>
+  <h2>Таңғажайып сәулет өнері. Тілдік норма. Үтір</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak22/index.html">
+  <span>19-САБАҚ</span>
+  <h2>Киіз үй - ғажап сәулет туындысы. Тырнақша</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak23/index.html">
+  <span>20-САБАҚ</span>
+  <h2>Дизайн өнерінің даму тарихы. Жақша. Нүктелі үтір</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak24/index.html">
+  <span>21-САБАҚ</span>
+  <h2>Қазақстан сәулет өнерінің көне ескерткіштері. Сызықша</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak25/index.html">
+  <span>22-САБАҚ</span>
+  <h2>Қазақтың танымал сәулетшілері. Ғылыми әдебиет тілі</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak26/index.html">
+  <span>23-САБАҚ</span>
+  <h2>Заманауи сәулет туындылары</h2>
+  <b>Сабақты ашу →</b>
+</a>
+<a class="lesson" href="./sabak27/index.html">
+  <span>24-САБАҚ</span>
+  <h2>Ел астанасы - сәулет өнерінің жаңа тынысы. Қос нүкте</h2>
+  <b>Сабақты ашу →</b>
+</a>
+
+</nav>
+
+    <footer>
+  <span>Қазақ тілі · 24 тақырып</span>
+  <strong>BY DARKHAN</strong>
+</footer>
+  </main>
+</body>
+</html>

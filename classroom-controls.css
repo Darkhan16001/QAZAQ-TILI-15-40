@@ -1,0 +1,111 @@
+.darkhan-student-panel {
+    background:linear-gradient(135deg,#214d69,#233957);
+    border:2px solid #77b5d4;
+    border-radius:22px;
+    padding:25px;
+    margin:25px 0;
+    color:white;
+}
+
+.darkhan-student-panel h3 {
+    color:#ffd17e;
+    font-size:30px;
+    font-weight:900;
+    margin:0 0 20px;
+}
+
+.darkhan-student-controls {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:16px;
+}
+
+.darkhan-student-controls button {
+    width:74px;
+    height:65px;
+    background:#216e96;
+    color:white;
+    border:2px solid #90c8ef;
+    border-radius:15px;
+    font-size:35px;
+    font-weight:900;
+    cursor:pointer;
+}
+
+.darkhan-student-controls button:hover {
+    background:#3289b5;
+}
+
+.darkhan-student-controls button:disabled {
+    opacity:.35;
+    cursor:not-allowed;
+}
+
+.darkhan-student-number {
+    width:110px;
+    padding:10px;
+    border:2px solid #ffd17e;
+    border-radius:13px;
+    background:#102b44;
+    color:#ffd17e;
+    text-align:center;
+    font-size:37px;
+    font-weight:900;
+}
+
+.darkhan-team-counts {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:12px;
+    margin-top:22px;
+}
+
+.darkhan-team-count {
+    background:#142f4b;
+    padding:16px;
+    border:1px solid #547e9e;
+    border-radius:15px;
+    text-align:center;
+}
+
+.darkhan-team-count strong {
+    display:block;
+    color:#7df0b8;
+    font-size:32px;
+    margin:8px 0;
+}
+
+.darkhan-team-count span {
+    font-size:18px;
+    font-weight:800;
+}
+
+.darkhan-student-note {
+    margin:15px 0 0;
+    font-size:17px;
+    color:#dceaff;
+    text-align:center;
+}
+
+@media(max-width:700px) {
+    .darkhan-team-counts {
+        grid-template-columns:1fr;
+    }
+
+    .darkhan-student-controls button {
+        width:60px;
+        height:58px;
+    }
+
+    .darkhan-student-number {
+        font-size:30px;
+    }
+}
+
+@media print {
+    .darkhan-student-controls button {
+        display:none;
+    }
+}

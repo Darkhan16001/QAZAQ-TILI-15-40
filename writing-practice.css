@@ -1,0 +1,51 @@
+.darkhan-writing-task {
+    margin:25px 0;
+    padding:28px;
+    background:linear-gradient(135deg,#223d5d,#192c47);
+    border:2px solid #688baa;
+    border-left:7px solid #ffd17e;
+    border-radius:20px;
+}
+
+.darkhan-writing-task h2 {
+    font-size:clamp(29px,3vw,43px);
+    color:#ffd17e;
+    font-weight:900;
+}
+
+.darkhan-writing-task p {
+    font-size:clamp(23px,2.2vw,31px);
+    line-height:1.85;
+    font-weight:800;
+    color:#ffffff;
+}
+
+.darkhan-writing-example {
+    padding:20px;
+    background:#37405c;
+    border-radius:13px;
+    border:1px solid #8391aa;
+    color:#ffffff;
+    font-size:clamp(23px,2.1vw,29px);
+    line-height:1.8;
+    font-weight:850;
+    white-space:pre-wrap;
+}
+
+.darkhan-writing-instruction {
+    color:#8fe9c2!important;
+    font-weight:900!important;
+}
+
+.darkhan-writing-number {
+    display:inline-block;
+    color:#ffd17e;
+    font-size:22px;
+    font-weight:900;
+}
+
+@media(max-width:700px) {
+    .darkhan-writing-task {padding:17px}
+    .darkhan-writing-task p,
+    .darkhan-writing-example {font-size:20px}
+}

@@ -1,0 +1,60 @@
+/* DARKHAN PHOTO GALLERY */
+
+.darkhan-ten-gallery {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:17px;
+    margin:25px 0 35px;
+}
+
+.darkhan-ten-photo {
+    background:linear-gradient(145deg,#26435f,#182d48);
+    border:2px solid #678baa;
+    border-radius:20px;
+    padding:10px;
+    margin:0;
+    overflow:hidden;
+}
+
+.darkhan-ten-photo img {
+    display:block;
+    width:100%;
+    height:310px;
+    object-fit:contain;
+    border-radius:12px;
+    background:#0b1b2c;
+}
+
+.darkhan-ten-photo figcaption {
+    padding:12px 8px 4px;
+    color:#e2efff;
+    font-size:18px;
+    line-height:1.5;
+    font-weight:800;
+}
+
+.darkhan-ten-photo figcaption a {
+    color:#85dcff;
+    font-size:15px;
+}
+
+.darkhan-gallery-label {
+    color:#ffd17e;
+    font-size:25px;
+    font-weight:900;
+    margin:22px 0;
+}
+
+@media(max-width:750px) {
+    .darkhan-ten-gallery {
+        grid-template-columns:1fr;
+    }
+
+    .darkhan-ten-photo img {
+        height:240px;
+    }
+
+    .darkhan-ten-photo figcaption {
+        font-size:16px;
+    }
+}

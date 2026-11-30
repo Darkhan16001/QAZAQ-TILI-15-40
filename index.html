@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Қазақ тілі | BY DARKHAN</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 10% 10%, #285c80, transparent 36%),
+        linear-gradient(135deg, #071321, #132b47 55%, #0c1930);
+    color: #fff;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 800;
+}
+
+main {
+    max-width: 1550px;
+    margin: auto;
+    padding: 36px;
+}
+
+header {
+    padding: 55px;
+    border: 1px solid #7899b4;
+    border-radius: 28px;
+    background:
+        linear-gradient(130deg, #2d607f, #122740);
+    box-shadow: 0 20px 55px #0003;
+}
+
+.eyebrow {
+    color: #ffd27e;
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+h1 {
+    font-size: clamp(55px, 7vw, 108px);
+    line-height: 1.2;
+    margin: 15px 0 22px;
+    font-weight: 900;
+}
+
+header p {
+    color: #e7f3ff;
+    font-size: clamp(22px, 2.2vw, 31px);
+    font-weight: 750;
+    line-height: 1.6;
+    max-width: 1000px;
+}
+
+.section-title {
+    font-size: clamp(34px, 3.2vw, 52px);
+    margin: 45px 0 25px;
+}
+
+.lesson-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.lesson-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 330px;
+    padding: 34px;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(140deg, #1a3653, #11253d);
+    border: 1px solid #698baa;
+    border-radius: 23px;
+    transition: transform .2s, background .2s;
+}
+
+.lesson-card:hover {
+    transform: translateY(-5px);
+    background: #275174;
+    border-color: #9ed6ff;
+}
+
+.lesson-number {
+    font-size: 22px;
+    font-weight: 900;
+    color: #ffd27e;
+}
+
+.lesson-card h2 {
+    font-size: clamp(30px, 2.9vw, 45px);
+    font-weight: 900;
+    line-height: 1.35;
+    margin: 25px 0;
+    overflow-wrap: anywhere;
+}
+
+.lesson-bottom {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    border-top: 1px solid #526f8b;
+    padding-top: 20px;
+}
+
+.lesson-bottom span {
+    font-size: 20px;
+    color: #dceafa;
+}
+
+.lesson-bottom strong {
+    font-size: 24px;
+    color: #7deabc;
+    font-weight: 900;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 45px 0;
+    font-size: 20px;
+    color: #ffd27e;
+}
+
+@media (max-width: 850px) {
+    .lesson-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    header {
+        padding: 28px;
+    }
+
+    .lesson-card {
+        min-height: 255px;
+        padding: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+    <div class="eyebrow">
+        1-КУРС · ИНТЕРАКТИВТІ САБАҚТАР
+    </div>
+
+    <h1>Қазақ тілі</h1>
+
+    <p>
+        24 тақырып · 80 минуттық сабақтар ·
+        25 оқушы · 3 команда
+    </p>
+</header>
+
+<h2 class="section-title">📚 Барлық сабақтар</h2>
+
+<nav class="lesson-grid">
+<a class="lesson-card" href="./sabak01/index.html">
+  <div class="lesson-number">1-САБАҚ</div>
+  <h2>Қазақстан индустриясы</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak02/index.html">
+  <div class="lesson-number">2-САБАҚ</div>
+  <h2>Қара көмір. Мыс кендері. Сөйлеу шеберлігіне қойылатын талаптар</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak03/index.html">
+  <div class="lesson-number">3-САБАҚ</div>
+  <h2>Мұнай индустриясы. Сөз дәлдігі</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak04/index.html">
+  <div class="lesson-number">4-САБАҚ</div>
+  <h2>Әлемнің ірі индустриялық алпауыттары Қазақстанда</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak06/index.html">
+  <div class="lesson-number">5-САБАҚ</div>
+  <h2>Жаһандық құзыреттер</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak07/index.html">
+  <div class="lesson-number">6-САБАҚ</div>
+  <h2>Ұлттық мәдениеттің жаһандану үрдісі. Тілдік норма. Ғылыми стиль</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak08/index.html">
+  <div class="lesson-number">7-САБАҚ</div>
+  <h2>Экономикалық жаһандану. Сөзжасамдық тәсілдер</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak09/index.html">
+  <div class="lesson-number">8-САБАҚ</div>
+  <h2>Аумақтық жаһандану. Сөзжасамның аналитикалық тәсілі</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak10/index.html">
+  <div class="lesson-number">9-САБАҚ</div>
+  <h2>Ақпараттық-коммуникациялық жаһандану. Лексика-семантикалық тәсіл</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak11/index.html">
+  <div class="lesson-number">10-САБАҚ</div>
+  <h2>Адамзат дамуының жаһандық мәселелері. Сөзжасамдық нормалар</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak13/index.html">
+  <div class="lesson-number">11-САБАҚ</div>
+  <h2>Қоғамның байлығы — адам. Сынақ</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak14/index.html">
+  <div class="lesson-number">12-САБАҚ</div>
+  <h2>Адам өмірін қорғау — басты міндет. Сөз тазалығы</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak15/index.html">
+  <div class="lesson-number">13-САБАҚ</div>
+  <h2>Адамның денсаулығы — қоғам байлығы. Тіркестердің мағыналық байланысы</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak16/index.html">
+  <div class="lesson-number">14-САБАҚ</div>
+  <h2>Қоршаған орта мен спорттың адам өміріне әсері</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak17/index.html">
+  <div class="lesson-number">15-САБАҚ</div>
+  <h2>Адам өмірі және қоршаған орта. Сөйлем мүшелерінің орын тәртібі</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak18/index.html">
+  <div class="lesson-number">16-САБАҚ</div>
+  <h2>Спорттың адам өміріне пайдасы. Сөйлемдердің орын тәртібі</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak20/index.html">
+  <div class="lesson-number">17-САБАҚ</div>
+  <h2>Қазақстан сәулет өнерінің дамуы</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak21/index.html">
+  <div class="lesson-number">18-САБАҚ</div>
+  <h2>Таңғажайып сәулет өнері. Тілдік норма. Үтір</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak22/index.html">
+  <div class="lesson-number">19-САБАҚ</div>
+  <h2>Киіз үй — ғажап сәулет туындысы. Тырнақша</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak23/index.html">
+  <div class="lesson-number">20-САБАҚ</div>
+  <h2>Дизайн өнерінің даму тарихы. Жақша. Нүктелі үтір</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak24/index.html">
+  <div class="lesson-number">21-САБАҚ</div>
+  <h2>Қазақстан сәулет өнерінің көне ескерткіштері. Сызықша</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak25/index.html">
+  <div class="lesson-number">22-САБАҚ</div>
+  <h2>Қазақтың танымал сәулетшілері. Ғылыми әдебиет тілі</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak26/index.html">
+  <div class="lesson-number">23-САБАҚ</div>
+  <h2>Заманауи сәулет туындылары</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+<a class="lesson-card" href="./sabak27/index.html">
+  <div class="lesson-number">24-САБАҚ</div>
+  <h2>Ел астанасы — сәулет өнерінің жаңа тынысы. Қос нүкте</h2>
+  <div class="lesson-bottom">
+    <span>⏱ 80 минут</span>
+    <strong>Сабақты ашу →</strong>
+  </div>
+</a>
+
+</nav>
+
+<footer>
+    <span>Қазақ тілі · 24 сабақ</span>
+    <strong>BY DARKHAN</strong>
+</footer>
+
+</main>
+</body>
+</html>

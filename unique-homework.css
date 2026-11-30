@@ -1,0 +1,61 @@
+.darkhan-homework {
+    background:linear-gradient(135deg,#203d5d,#182b45);
+    border:2px solid #7595b4;
+    border-radius:22px;
+    padding:32px;
+}
+
+.darkhan-homework-type {
+    display:inline-block;
+    padding:12px 20px;
+    background:#53436c;
+    color:#ffd17e;
+    border-radius:12px;
+    font-size:20px;
+    font-weight:900;
+}
+
+.darkhan-homework h2 {
+    font-size:clamp(34px,3.3vw,49px);
+    color:#ffd17e;
+    font-weight:900;
+    line-height:1.3;
+}
+
+.darkhan-homework li {
+    font-size:clamp(23px,2.2vw,30px);
+    line-height:1.75;
+    font-weight:750;
+    margin:14px 0;
+}
+
+.darkhan-homework-result {
+    background:#184c46;
+    border:2px solid #69c9ab;
+    border-radius:15px;
+    padding:22px;
+    margin-top:28px;
+}
+
+.darkhan-homework-result strong {
+    color:#7ff0b8;
+    font-size:26px;
+}
+
+.darkhan-homework-criteria {
+    background:#40364f;
+    border-left:6px solid #ffd17e;
+    padding:22px;
+    border-radius:15px;
+    margin-top:20px;
+}
+
+.darkhan-homework-criteria strong {
+    color:#ffd17e;
+    font-size:25px;
+}
+
+@media(max-width:700px) {
+    .darkhan-homework {padding:18px}
+    .darkhan-homework li {font-size:19px}
+}

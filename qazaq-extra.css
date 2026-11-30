@@ -1,0 +1,113 @@
+/* DARKHAN EXTRA LESSON DESIGN */
+
+.darkhan-explanation {
+  padding:32px;
+  margin:28px 0;
+  background:linear-gradient(135deg,#233e5f,#172b45);
+  border:2px solid #6a91b4;
+  border-left:7px solid #ffd17e;
+  border-radius:22px;
+}
+
+.darkhan-explanation h2 {
+  color:#ffd17e;
+  font-size:clamp(32px,3vw,46px);
+  font-weight:900;
+}
+
+.darkhan-explanation h3 {
+  color:#a7d9ff;
+  font-size:clamp(26px,2.5vw,36px);
+  font-weight:900;
+}
+
+.darkhan-explanation p {
+  color:#f5f8ff;
+  font-size:clamp(23px,2.2vw,31px);
+  font-weight:800;
+  line-height:1.9;
+}
+
+.darkhan-photo-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:19px;
+  margin:30px 0;
+}
+
+.darkhan-photo-card {
+  background:#19324e;
+  border:2px solid #6b8eab;
+  border-radius:20px;
+  overflow:hidden;
+  margin:0;
+  min-width:0;
+}
+
+.darkhan-photo-card img {
+  display:block;
+  width:100%;
+  height:300px;
+  object-fit:contain;
+  background:#0d1a2a;
+}
+
+.darkhan-photo-card figcaption {
+  padding:16px;
+  color:#dbeafb;
+  font-size:16px;
+  line-height:1.6;
+  font-weight:700;
+  overflow-wrap:anywhere;
+}
+
+.darkhan-photo-card a {
+  color:#90dbff;
+}
+
+.darkhan-highlight-gold {
+  color:#ffd17e!important;
+  font-weight:900!important;
+}
+
+.darkhan-highlight-blue {
+  color:#8cdcff!important;
+  font-weight:900!important;
+}
+
+.darkhan-highlight-green {
+  color:#7ff0b6!important;
+  font-weight:900!important;
+}
+
+.darkhan-highlight-red {
+  color:#ff9bac!important;
+  font-weight:900!important;
+}
+
+.darkhan-example {
+  border-radius:17px;
+  border:2px solid #499e83;
+  background:#17443f;
+  padding:25px;
+  margin:20px 0;
+}
+
+.darkhan-example p {
+  color:#edfff5;
+}
+
+@media(max-width:750px) {
+  .darkhan-photo-grid {
+    grid-template-columns:1fr;
+  }
+  .darkhan-photo-card img {
+    height:225px;
+  }
+  .darkhan-explanation {
+    padding:20px;
+  }
+  .darkhan-explanation p {
+    font-size:20px;
+  }
+}

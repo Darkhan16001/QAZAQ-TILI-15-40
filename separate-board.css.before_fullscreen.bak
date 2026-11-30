@@ -1,0 +1,148 @@
+/* DARKHAN SEPARATE BOARD */
+
+.darkhan-open-board {
+    background:linear-gradient(135deg,#7959b4,#3b75a0)!important;
+    border:2px solid #d7bdff!important;
+}
+
+.darkhan-board-modal {
+    position:fixed;
+    inset:0;
+    z-index:999999;
+    display:none;
+    flex-direction:column;
+    background:#091729;
+    color:white;
+}
+
+.darkhan-board-modal.open {
+    display:flex;
+}
+
+.darkhan-board-header {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    padding:14px 24px;
+    background:#173451;
+    border-bottom:2px solid #587a9b;
+}
+
+.darkhan-board-header h2 {
+    font-size:clamp(23px,2.5vw,37px);
+    margin:0;
+    color:#ffd17e;
+    font-weight:900;
+}
+
+.darkhan-board-inner {
+    flex:1;
+    min-height:0;
+    overflow:auto;
+    display:flex;
+    flex-direction:column;
+    padding:15px 24px 22px;
+}
+
+.darkhan-board-inner .card {
+    flex:1;
+    min-height:0;
+    display:flex;
+    flex-direction:column;
+    padding:0;
+    margin:0;
+    border:0;
+    background:transparent;
+}
+
+.darkhan-board-inner .board {
+    order:1;
+    flex:1;
+    min-height:280px;
+    width:100%;
+    height:100%;
+    background:white;
+    border:3px solid #d6e4f6;
+    border-radius:16px;
+    display:block;
+    touch-action:none;
+}
+
+.darkhan-board-inner .tools {
+    order:2;
+    display:flex;
+    flex-wrap:wrap;
+    gap:9px;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+    margin:15px 0 0;
+    padding:12px;
+    background:#17334d;
+    border-radius:16px;
+}
+
+.darkhan-board-inner .tools .btn {
+    font-size:18px;
+    min-height:48px;
+    margin:0;
+}
+
+.darkhan-board-inner .tools input[type=color] {
+    width:52px;
+    height:48px;
+    cursor:pointer;
+}
+
+.darkhan-board-inner .tools input[type=range] {
+    width:115px;
+}
+
+.darkhan-board-footer {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+    padding:12px 24px;
+    background:#122941;
+    border-top:1px solid #617c9b;
+}
+
+.darkhan-board-footer span {
+    font-size:17px;
+    color:#d5e8fa;
+}
+
+body.darkhan-board-open {
+    overflow:hidden!important;
+}
+
+@media(max-width:700px) {
+    .darkhan-board-header {
+        padding:10px;
+    }
+    .darkhan-board-inner {
+        padding:10px;
+    }
+    .darkhan-board-inner .tools {
+        padding:8px;
+    }
+    .darkhan-board-inner .tools .btn {
+        font-size:14px;
+        padding:9px;
+    }
+    .darkhan-board-footer {
+        padding:10px;
+    }
+    .darkhan-board-footer span {
+        display:none;
+    }
+}
+
+@media print {
+    .darkhan-board-modal,
+    .darkhan-open-board {
+        display:none!important;
+    }
+}

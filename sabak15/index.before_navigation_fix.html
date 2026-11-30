@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Адам денсаулығы - қоғам байлығы | QAZAQ TILI</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#17172d,#373052);
+    color: white;
+    padding: 40px;
+}
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+.card {
+    background: #292b49;
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid #777099;
+}
+h1 { color: #ffd17d; }
+a { color: #8ddcff; }
+canvas {
+    width: 100%;
+    height: 350px;
+    background: white;
+    border-radius: 12px;
+    touch-action: none;
+}
+button {
+    padding: 12px 20px;
+    margin: 8px;
+    border: 0;
+    border-radius: 9px;
+    cursor: pointer;
+}
+</style>
+<!-- DARKHAN BIG FONT START -->
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap");
+
+:root {
+    --lesson-text-size: 28px;
+}
+
+/* БАРЛЫҚ МӘТІН */
+body {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif !important;
+    font-weight: 700 !important;
+}
+
+/* НЕГІЗГІ ТАҚЫРЫП */
+h1,
+.hero h1 {
+    font-size: clamp(43px, 5vw, 76px) !important;
+    font-weight: 900 !important;
+    line-height: 1.18 !important;
+}
+
+/* БӨЛІМ ТАҚЫРЫПТАРЫ */
+h2 {
+    font-size: clamp(32px, 3.6vw, 48px) !important;
+    font-weight: 900 !important;
+    line-height: 1.3 !important;
+}
+
+/* КІШІ ТАҚЫРЫПТАР */
+h3 {
+    font-size: clamp(27px, 2.8vw, 36px) !important;
+    font-weight: 900 !important;
+    line-height: 1.4 !important;
+}
+
+/* ТҮСІНДІРМЕЛЕР */
+p,
+li,
+.lead,
+.card p,
+.callout,
+.industry-explanation p,
+.industry-explanation li {
+    font-size: clamp(23px, 2.3vw, 32px) !important;
+    font-weight: 700 !important;
+    line-height: 1.75 !important;
+}
+
+/* ДӘПТЕР КОНСПЕКТІ */
+.notes p,
+.notes li {
+    font-size: clamp(23px, 2.3vw, 30px) !important;
+    font-weight: 700 !important;
+    line-height: 1.85 !important;
+}
+
+/* МЕНЮ */
+.navbtn,
+.nav-btn,
+#sidebarNav button {
+    font-size: 18px !important;
+    font-weight: 900 !important;
+    line-height: 1.4 !important;
+}
+
+/* БАТЫРМАЛАР */
+.btn,
+.choice,
+button[data-option] {
+    font-size: clamp(19px, 1.9vw, 26px) !important;
+    font-weight: 900 !important;
+    min-height: 54px;
+}
+
+/* МЫСАЛДАР */
+.example,
+.quote {
+    font-size: 28px !important;
+    font-weight: 900 !important;
+}
+
+/* ОЙЫН СҰРАҚТАРЫ */
+.question h2,
+.question-card h2,
+#gameQuestion {
+    font-size: clamp(30px, 3vw, 43px) !important;
+    font-weight: 900 !important;
+}
+
+/* КОМАНДА АТАУЫ */
+.team h3,
+.team-card h3 {
+    font-size: 24px !important;
+    font-weight: 900 !important;
+}
+
+/* ҰПАЙЛАР */
+.teamScore,
+.team-score {
+    font-size: 54px !important;
+    font-weight: 900 !important;
+}
+
+/* ҮЙ ЖҰМЫСЫ */
+.homework p,
+.homework li,
+.darkhan-homework p {
+    font-size: 28px !important;
+    font-weight: 750 !important;
+    line-height: 1.85 !important;
+}
+
+/* ФОТО АСТЫНДАҒЫ МӘТІН */
+figcaption,
+.industry-photo figcaption {
+    font-size: 20px !important;
+    font-weight: 750 !important;
+}
+
+/* ТАҚЫРЫПТЫҚ БЕЛГІ */
+.eyebrow {
+    font-size: 17px !important;
+    font-weight: 900 !important;
+}
+
+/* ЖАЗУЛАР КЕСІЛІП ҚАЛМАСЫН */
+.card,
+.question,
+.question-card,
+.industry-explanation,
+.homework {
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+
+/* ТЕЛЕФОНҒА БЕЙІМДЕУ */
+@media (max-width: 700px) {
+    h1, .hero h1 {
+        font-size: 36px !important;
+    }
+
+    h2 {
+        font-size: 29px !important;
+    }
+
+    h3 {
+        font-size: 24px !important;
+    }
+
+    p, li, .lead,
+    .notes p, .notes li,
+    .homework p, .homework li,
+    .industry-explanation p {
+        font-size: 19px !important;
+    }
+
+    .btn, .choice {
+        font-size: 17px !important;
+    }
+
+    .navbtn, .nav-btn {
+        font-size: 15px !important;
+    }
+}
+</style>
+<!-- DARKHAN BIG FONT END -->
+</head>
+<body>
+<main>
+<a href="../index.html">← Барлық сабақтар</a>
+
+<div class="card">
+<h1>Адам денсаулығы - қоғам байлығы</h1>
+<p>Қазақ тілі • 80 минут • 25 оқушы • 3 команда</p>
+
+<h2>Интерактивті тақта</h2>
+<canvas id="board"></canvas>
+
+<button onclick="clearBoard()">Тақтаны тазалау</button>
+<button onclick="saveBoard()">PNG сақтау</button>
+</div>
+</main>
+
+<script>
+const canvas = document.getElementById("board");
+const ctx = canvas.getContext("2d");
+canvas.width = 1000;
+canvas.height = 350;
+
+let drawing = false;
+
+function point(e) {
+    const r = canvas.getBoundingClientRect();
+    return {
+        x: (e.clientX-r.left)*canvas.width/r.width,
+        y: (e.clientY-r.top)*canvas.height/r.height
+    };
+}
+
+canvas.addEventListener("pointerdown", e => {
+    drawing = true;
+    const p = point(e);
+    ctx.beginPath();
+    ctx.moveTo(p.x,p.y);
+    canvas.setPointerCapture(e.pointerId);
+});
+
+canvas.addEventListener("pointermove", e => {
+    if (!drawing) return;
+    const p = point(e);
+    ctx.strokeStyle = "#111111";
+    ctx.lineWidth = 4;
+    ctx.lineCap = "round";
+    ctx.lineTo(p.x,p.y);
+    ctx.stroke();
+});
+
+canvas.addEventListener("pointerup", () => drawing=false);
+canvas.addEventListener("pointercancel", () => drawing=false);
+
+function clearBoard() {
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+}
+
+function saveBoard() {
+    const a = document.createElement("a");
+    a.download = "taqta.png";
+    a.href = canvas.toDataURL("image/png");
+    a.click();
+}
+</script>
+<!-- DARKHAN TOOLS START -->
+<link rel="stylesheet" href="../lesson-tools.css">
+
+<section class="card" id="lesson-tools">
+  <h2>⏱ 80 минуттық сабақ таймері</h2>
+  <h1 id="timer">80:00</h1>
+  <div class="row">
+    <button id="startTimer">▶ Бастау</button>
+    <button id="pauseTimer">⏸ Тоқтата тұру</button>
+    <button id="resetTimer">↻ Қайта бастау</button>
+  </div>
+</section>
+
+<section class="card">
+  <h2>✏️ Интерактивті тақта</h2>
+  <p>Мұғалім тақтаға жазып, мысалдар көрсете алады.</p>
+
+  <div class="row">
+    <button id="pen">✏️ Қалам</button>
+    <button id="eraser">Өшіргіш</button>
+    <input id="boardColor" type="color" value="#111111">
+    <label>Қалыңдығы
+      <input id="boardSize" type="range" min="1" max="20" value="4">
+    </label>
+    <button id="clearBoard">Тазалау</button>
+    <button id="saveBoard">PNG сақтау</button>
+  </div>
+
+  <canvas id="interactiveBoard" class="board"></canvas>
+</section>
+
+<section class="card">
+  <h2>🏆 Командалық бағалау</h2>
+  <p>25 оқушы • 3 команда • 9 / 8 / 8</p>
+  <div id="teamScores" class="score-grid"></div>
+
+  <div class="row">
+    <button id="showWinner">Жеңімпазды анықтау</button>
+    <button id="resetScores">Ұпайларды тазалау</button>
+  </div>
+
+  <h2 id="winner"></h2>
+</section>
+
+<script src="../lesson-tools.js" defer></script>
+<!-- DARKHAN TOOLS END -->
+</body>
+</html>
